@@ -1,7 +1,7 @@
 namespace source_cst;
 
 import std;
-import .internal.core;
+import .internal.source_cst_core;
 
 struct CstEdit {
     ok:    bool      = false,
@@ -26,7 +26,7 @@ fn replace_range(src: const u8[:], start: i64, end: i64, rep: const u8[:]) -> Cs
         return CstEdit { ok: false, rc: 2, .. };
     }
     var buf: u8[>..] = [];
-    core::splice_bytes(src, start, end, rep, buf);
+    source_cst_core::splice_bytes(src, start, end, rep, buf);
     var out = CstEdit { ok: true, rc: 0, delta: rep.len - (end - start), .. };
     out.text = buf[..];
     return out;

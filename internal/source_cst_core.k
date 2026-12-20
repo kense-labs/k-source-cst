@@ -1,4 +1,4 @@
-namespace core;
+namespace source_cst_core;
 
 import std;
 
