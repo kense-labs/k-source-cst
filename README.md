@@ -1,6 +1,6 @@
 # k-source-cst
 
-K0904 · 保留注释语法树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0904 · 保留注释语法树 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 保留注释与空白的具体语法树（CST）字节区间替换器，严格校验 [start, end] 偏移边界并无损拼接前后文与替换片段。
 
@@ -11,7 +11,7 @@ K0904 · 保留注释语法树 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_cst;`：
 
 ```sh
-k add kense-labs/k-source-cst --version "^0.1.0"
+k add kense-labs/k-source-cst --version "^0.1.1"
 k lock
 k audit
 ```
