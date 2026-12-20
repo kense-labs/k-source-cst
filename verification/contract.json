@@ -1,0 +1,8 @@
+{
+  "scope": "保留注释与空白的具体语法树（CST）字节区间替换器，严格校验 [start, end] 偏移边界并无损拼接前后文与替换片段。",
+  "domain": "源码串与合法/越界/反转起止偏移共 32 组无损区间替换验证。",
+  "mutant": [
+    "    if start < 0 || end < start || end > src.len {",
+    "    if start < 0 || end > src.len {"
+  ]
+}
