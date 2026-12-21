@@ -10,14 +10,14 @@ struct CstEdit {
     text:  u8[..127] = "",
 }
 
-fn cst_diagnostic(rc: i64) -> const u8[:] {
+inline fn cst_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_byte_range"; }
     if rc == 2 { return "edited_buffer_overflow"; }
     return "unknown_error";
 }
 
-fn replace_range(src: const u8[:], start: i64, end: i64, rep: const u8[:]) -> CstEdit {
+inline fn replace_range(src: const u8[:], start: i64, end: i64, rep: const u8[:]) -> CstEdit {
     if start < 0 || end < start || end > src.len {
         return CstEdit { ok: false, rc: 1, .. };
     }
